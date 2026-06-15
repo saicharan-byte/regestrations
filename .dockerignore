@@ -1,0 +1,11 @@
+target/
+.git/
+.gitignore
+.gitattributes
+.mvn/
+.settings/
+.classpath
+.project
+*.log
+HELP.md
+database-setup.sql
